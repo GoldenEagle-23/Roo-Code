@@ -35,7 +35,7 @@
 		"@types/qrcode": "^1.5.5",
 		"@vscode/codicons": "^0.0.36",
 		"@vscode/webview-ui-toolkit": "^1.4.0",
-		"axios": "^1.12.0",
+		"axios": "^1.15.2",
 		"class-variance-authority": "^0.7.1",
 		"clsx": "^2.1.1",
 		"cmdk": "^1.0.0",
@@ -46,7 +46,7 @@
 		"fzf": "^0.5.2",
 		"hast-util-to-jsx-runtime": "^2.3.6",
 		"i18next": "^25.0.0",
-		"i18next-http-backend": "^3.0.2",
+		"i18next-http-backend": "^3.0.5",
 		"katex": "^0.16.11",
 		"knuth-shuffle-seeded": "^1.0.6",
 		"lru-cache": "^11.1.0",
@@ -102,7 +102,7 @@
 		"@vitest/ui": "^3.2.3",
 		"identity-obj-proxy": "^3.0.0",
 		"jsdom": "^26.0.0",
-		"vite": "6.3.6",
+		"vite": "6.4.2",
 		"vitest": "^3.2.3"
 	}
 }
