@@ -16,7 +16,7 @@
 	},
 	"dependencies": {
 		"@roo-code/types": "workspace:^",
-		"esbuild": "^0.25.0",
+		"esbuild": "^0.28.1",
 		"execa": "^9.5.2",
 		"openai": "^5.12.2",
 		"zod": "^3.25.61"
@@ -25,6 +25,6 @@
 		"@roo-code/config-eslint": "workspace:^",
 		"@roo-code/config-typescript": "workspace:^",
 		"@types/node": "^24.1.0",
-		"vitest": "^3.2.3"
+		"vitest": "^3.2.6"
 	}
 }
